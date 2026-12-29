@@ -50,15 +50,17 @@ jobs:
     env:
       KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
       KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+      KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+      KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
     steps:
       - name: Look for the signing key
         id: key
         run: |
-          if [ -n "$KEYSTORE_BASE64" ] && [ -n "$KEYSTORE_PASSWORD" ]; then
+          if [ -n "$KEYSTORE_BASE64" ] && [ -n "$KEYSTORE_PASSWORD" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASSWORD" ]; then
             echo "present=true" >> "$GITHUB_OUTPUT"
           else
             echo "present=false" >> "$GITHUB_OUTPUT"
-            echo "::notice title=No release published::Add the repository secrets KEYSTORE_BASE64 and KEYSTORE_PASSWORD, then run this workflow again."
+            echo "::notice title=No release published::Add the repository secrets KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS and KEY_PASSWORD, then run this workflow again."
           fi
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -84,7 +86,7 @@ jobs:
           export APPSET_KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
           trap 'rm -f "$APPSET_KEYSTORE_FILE"' EXIT
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$APPSET_KEYSTORE_FILE"
-          export APPSET_KEYSTORE_PASSWORD="$KEYSTORE_PASSWORD" APPSET_KEY_PASSWORD="$KEYSTORE_PASSWORD" APPSET_KEY_ALIAS=appset
+          export APPSET_KEYSTORE_PASSWORD="$KEYSTORE_PASSWORD" APPSET_KEY_PASSWORD="$KEY_PASSWORD" APPSET_KEY_ALIAS="$KEY_ALIAS"
           ./gradlew :app:assembleRelease -PbuildNumber="$GITHUB_RUN_NUMBER" --no-configuration-cache
 
       - name: Verify the APK

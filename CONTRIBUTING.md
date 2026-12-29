@@ -29,11 +29,13 @@ Two rules hold the design together:
 
 ## Releases
 
-A push to `main` runs the tests and publishes a signed release. This needs two repository secrets:
+A push to `main` runs the tests and publishes a signed release. This needs four repository secrets:
 
 | Secret | Content |
 | --- | --- |
 | `KEYSTORE_BASE64` | The release keystore, encoded with `base64 -w0` |
-| `KEYSTORE_PASSWORD` | Its password. The key alias is `appset` and uses the same password. |
+| `KEYSTORE_PASSWORD` | The password of the keystore |
+| `KEY_ALIAS` | The name of the key inside it |
+| `KEY_PASSWORD` | The password of that key |
 
 Without them the tests still run and no release is published. The first two parts of the version number come from `version.properties`, the last one is the number of the workflow run.
