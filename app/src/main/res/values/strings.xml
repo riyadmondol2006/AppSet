@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">AppSet</string>
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="add">Add</string>
+    <string name="done">Done</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="open">Open</string>
+    <string name="stop">Stop</string>
+    <string name="clear">Clear</string>
+    <string name="more">More options</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="no_value">not set</string>
+    <string name="value_hidden">hidden by Android</string>
+    <string name="empty_value">empty</string>
+    <string name="paused">Paused</string>
+    <string name="restore_now">Restore now</string>
+    <string name="try_again">Try again</string>
+    <string name="pause_30">Pause 30 min</string>
+    <plurals name="settings_changed">
+        <item quantity="one">%d setting changed.</item>
+        <item quantity="other">%d settings changed.</item>
+    </plurals>
+    <plurals name="settings_count">
+        <item quantity="one">%d setting</item>
+        <item quantity="other">%d settings</item>
+    </plurals>
+
+    <!-- Navigation -->
+    <string name="nav_apps">Apps</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Apps -->
+    <string name="search_apps">Search apps</string>
+    <string name="filter_configured">Configured</string>
+    <string name="filter_system">System apps</string>
+    <string name="sort">Sort</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_updated">Last updated</string>
+    <string name="sort_installed">Install date</string>
+    <string name="sort_descending">Reverse order</string>
+    <string name="section_configured">Configured</string>
+    <string name="section_all">All apps</string>
+    <string name="work_app">Work</string>
+    <string name="app_automatic">%1$s, automatic</string>
+    <string name="app_manual">%1$s, when opened from AppSet</string>
+    <string name="app_active">On now</string>
+    <string name="no_apps_found">No app matches “%1$s”</string>
+    <string name="no_apps_found_hint">Check the spelling, or include system apps.</string>
+    <string name="no_apps_configured">No app is set up yet</string>
+    <string name="no_apps_configured_hint">Pick an app from the full list and choose what should change while it is open.</string>
+    <string name="show_all_apps">Show all apps</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="add_to_selected">Add settings</string>
+    <plurals name="added_to_apps">
+        <item quantity="one">Added to %d app</item>
+        <item quantity="other">Added to %d apps</item>
+    </plurals>
+    <string name="cleaned_up">Cleaned up</string>
+    <string name="uninstalled_profiles">Not on this phone</string>
+    <plurals name="uninstalled_profiles_about">
+        <item quantity="one">Settings are kept for %d app that is not installed</item>
+        <item quantity="other">Settings are kept for %d apps that are not installed</item>
+    </plurals>
+    <string name="clean_up">Clean up</string>
+
+    <!-- Status card -->
+    <string name="status_setup_title">Finish setting up</string>
+    <string name="status_setup_text">AppSet still needs permission to change settings.</string>
+    <string name="status_detect_title">Automatic profiles are waiting</string>
+    <string name="status_detect_text">AppSet cannot see which app is open yet, so it only works when you open apps from here.</string>
+    <string name="status_continue">Continue</string>
+    <string name="status_paused_title">Paused</string>
+    <string name="status_paused_until">Profiles apply again at %1$s.</string>
+    <string name="status_paused_forever">Profiles stay off until you resume.</string>
+    <string name="status_resume">Resume</string>
+    <string name="status_active_title">%1$s is using its settings</string>
+    <plurals name="status_active_many">
+        <item quantity="one">%d app is using its settings</item>
+        <item quantity="other">%d apps are using their settings</item>
+    </plurals>
+    <string name="status_stuck_title">Some settings did not go back</string>
+    <string name="status_stuck_text">Tap to see which ones and try again.</string>
+
+    <!-- App profile -->
+    <string name="open_with_settings">Open with settings</string>
+    <string name="add_shortcut">Add shortcut</string>
+    <string name="update_shortcut">Edit shortcut</string>
+    <string name="automatic">Apply automatically</string>
+    <string name="automatic_about">Whenever this app opens, from anywhere</string>
+    <string name="automatic_needs_detection">Needs app detection. Tap to set it up.</string>
+    <string name="profile_settings">While the app is open</string>
+    <string name="profile_empty">Nothing changes yet</string>
+    <string name="profile_empty_hint">Add a preset such as Banking, or choose single settings.</string>
+    <string name="add_setting">Add settings</string>
+    <string name="then_original">then back to what it was</string>
+    <string name="then_value">then %1$s</string>
+    <string name="profile_behavior">Behavior</string>
+    <string name="restore_when_leaving">Put back when I leave</string>
+    <string name="restore_when_leaving_about">Off keeps the changes until you tap Restore</string>
+    <string name="grace">Wait before putting back</string>
+    <string name="grace_about">Time to check a code in another app and return</string>
+    <string name="grace_default">Default (%1$s)</string>
+    <string name="launch_delay">Wait before opening</string>
+    <string name="launch_delay_about">Gives slow settings time to take effect</string>
+    <string name="restart_app">Close the app first</string>
+    <string name="restart_app_about">So it cannot reuse what it saw earlier</string>
+    <string name="needs_shizuku">Needs Shizuku</string>
+    <string name="right_away">Right away</string>
+    <string name="copy_to_apps">Copy to other apps</string>
+    <plurals name="copied_to_apps">
+        <item quantity="one">Copied to %d app</item>
+        <item quantity="other">Copied to %d apps</item>
+    </plurals>
+    <string name="pause_app">Pause this app</string>
+    <string name="resume_app">Resume this app</string>
+    <string name="remove_all">Remove all settings</string>
+    <string name="remove_all_question">Remove every setting for %1$s?</string>
+    <string name="setting_removed">%1$s removed</string>
+    <string name="usage_needed_for_accessibility">With accessibility off, AppSet needs usage access to notice when you leave this app. Without it, restore from the notification.</string>
+    <string name="app_not_installed">This app is not installed any more</string>
+    <string name="profile_paused_until">Paused until %1$s</string>
+    <string name="profile_paused_forever">Paused until you resume it</string>
+
+    <!-- Durations -->
+    <plurals name="seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <string name="pause_for">Pause for</string>
+    <string name="until_resumed">Until I resume</string>
+
+    <!-- Shortcut -->
+    <string name="shortcut_name">Name</string>
+    <string name="shortcut_about">You do not need this: AppSet also reacts when you open the app as always. A shortcut is an extra for the rare app that checks before anything else can react.</string>
+    <string name="shortcut_updated">Shortcut updated</string>
+    <string name="shortcut_requested">Your launcher will ask where to put it</string>
+    <string name="shortcut_unsupported">Your launcher does not support shortcuts</string>
+    <string name="shortcut_failed">Your launcher refused the shortcut</string>
+
+    <!-- Launching -->
+    <string name="launching">Preparing %1$s</string>
+    <string name="launch_failed_title">%1$s could not be opened</string>
+    <string name="launch_failed_text">It may have been removed or belong to a locked profile. Your settings are back to normal.</string>
+    <string name="launch_problem_title">Not everything could be applied</string>
+    <string name="open_anyway">Open anyway</string>
+    <string name="set_up">Set up</string>
+
+    <!-- Adding settings -->
+    <string name="add_title">Add settings</string>
+    <string name="add_presets">Presets</string>
+    <string name="add_custom">Any other setting</string>
+    <string name="add_custom_about">Type a key yourself or pick one from this phone</string>
+    <string name="search_settings">Search settings</string>
+    <string name="already_added">Added</string>
+    <string name="edit_setting">Edit setting</string>
+    <string name="new_setting">New setting</string>
+    <string name="table_system">System</string>
+    <string name="table_secure">Secure</string>
+    <string name="table_global">Global</string>
+    <string name="field_key">Key</string>
+    <string name="field_label">Name (optional)</string>
+    <string name="field_value">Value while open</string>
+    <string name="field_after">When the app closes</string>
+    <string name="after_original">Put the old value back</string>
+    <string name="after_fixed">Set a fixed value</string>
+    <string name="field_after_value">Value after closing</string>
+    <string name="current_value">Now: %1$s</string>
+    <string name="key_not_on_phone">This phone does not have this key. Check the spelling.</string>
+    <string name="key_invalid">Use letters, digits, dots, dashes and underscores only</string>
+    <string name="key_duplicate">This app already changes that key</string>
+    <string name="percent">%1$d%%</string>
+
+    <!-- Activity -->
+    <string name="activity_now">Right now</string>
+    <string name="activity_nothing">Nothing is changed</string>
+    <string name="activity_nothing_about">Open an app you set up and its settings show up here.</string>
+    <string name="activity_history">History</string>
+    <string name="activity_empty">No history yet</string>
+    <string name="activity_clear">Clear history</string>
+    <string name="activity_was">Goes back to %1$s</string>
+    <string name="activity_stuck">Could not be put back: %1$s</string>
+    <string name="history_applied">Changed for %1$s</string>
+    <string name="history_restored">Put back after %1$s</string>
+    <string name="history_repaired">Repaired</string>
+    <string name="history_wipe">Developer options rescued</string>
+    <plurals name="history_wipe_about">
+        <item quantity="one">Android had reset them. %d value is back.</item>
+        <item quantity="other">Android had reset them. %d values are back.</item>
+    </plurals>
+    <string name="history_problem">Problem with %1$s</string>
+    <string name="history_generic">Settings</string>
+    <string name="history_repaired_about">Something else changed this, so AppSet set it right again.</string>
+    <string name="and_more">%1$s and %2$d more</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+
+    <!-- Tools -->
+    <string name="tool_developer">Developer options backup</string>
+    <string name="tool_developer_about">Keep a copy and bring everything back if it gets reset</string>
+    <string name="tool_explorer">Settings explorer</string>
+    <string name="tool_explorer_about">Browse every setting on this phone and its value</string>
+    <string name="tool_monitor">Change monitor</string>
+    <string name="tool_monitor_about">Flip something in Settings and see which key it changes</string>
+
+    <string name="developer_intro">Android wipes Developer options when its own screen opens while the menu is switched off. AppSet saves a copy before it hides the menu and repairs the damage by itself. You can also do both by hand here.</string>
+    <string name="developer_save">Save a copy now</string>
+    <string name="developer_saved">Copy saved</string>
+    <string name="developer_save_off">Switch Developer options on first. There is nothing to save while the menu is off.</string>
+    <string name="developer_copies">Saved copies</string>
+    <string name="developer_none">No copy yet. AppSet makes one the first time it hides Developer options.</string>
+    <plurals name="developer_customized">
+        <item quantity="one">%d value saved</item>
+        <item quantity="other">%d values saved</item>
+    </plurals>
+    <string name="developer_restore">Bring back</string>
+    <plurals name="developer_restored">
+        <item quantity="one">%d value brought back</item>
+        <item quantity="other">%d values brought back</item>
+    </plurals>
+    <string name="developer_same">Everything already matches this copy</string>
+    <string name="developer_limits">Android keeps a few options, such as the mock location app and the background process limit, where no app can save them.</string>
+
+    <string name="explorer_search">Search by key or value</string>
+    <string name="explorer_empty">Nothing matches</string>
+    <string name="explorer_empty_hint">Check the spelling, or look in another table.</string>
+    <plurals name="explorer_count">
+        <item quantity="one">%d key</item>
+        <item quantity="other">%d keys</item>
+    </plurals>
+    <string name="explorer_copy_key">Copy key</string>
+    <string name="explorer_copy_value">Copy value</string>
+    <string name="explorer_use">Use for an app</string>
+    <string name="choose_app">Choose an app</string>
+
+    <string name="monitor_running">Watching for changes</string>
+    <string name="monitor_waiting">Now flip something in Settings</string>
+    <string name="monitor_start">Start watching</string>
+    <string name="monitor_stop">Stop watching</string>
+    <string name="monitor_empty">No changes yet</string>
+    <string name="monitor_empty_hint">Leave AppSet and flip the thing you are curious about. Changes show up here.</string>
+    <string name="monitor_empty_about">Start watching, go to Android Settings, and flip the thing you are curious about.</string>
+
+    <!-- Settings -->
+    <string name="group_access">Access</string>
+    <string name="group_behavior">Behavior</string>
+    <string name="group_look">Appearance</string>
+    <string name="group_data">Backup</string>
+    <string name="group_automation">Automation</string>
+    <string name="group_about">About</string>
+
+    <string name="access_write">Change settings</string>
+    <string name="access_write_ok">AppSet can change settings</string>
+    <string name="access_write_missing">Required. Tap to allow it.</string>
+    <string name="access_detect">App detection</string>
+    <string name="access_detect_both">On</string>
+    <string name="access_detect_accessibility">On. Add usage access so no app switch is missed.</string>
+    <string name="access_detect_usage">On, up to a second late. Add accessibility to react instantly.</string>
+    <string name="access_detect_missing">Off. Profiles only apply when you open apps from AppSet.</string>
+    <string name="access_notifications">Notifications</string>
+    <string name="access_notifications_ok">You can restore from the notification</string>
+    <string name="access_notifications_missing">Off. You would not see when something needs attention.</string>
+    <string name="access_battery">Run in the background</string>
+    <string name="access_battery_ok">Not restricted</string>
+    <string name="access_battery_missing">Some phones stop AppSet before it can put things back</string>
+    <string name="access_shizuku">Shizuku</string>
+    <string name="shizuku_ready">Connected</string>
+    <string name="shizuku_not_installed">Optional. Unlocks refresh rate and other protected settings.</string>
+    <string name="shizuku_not_running">Installed, but not started</string>
+    <string name="shizuku_not_allowed">Running. Tap to connect.</string>
+    <string name="shizuku_denied">Access was denied. Allow AppSet inside Shizuku.</string>
+    <string name="shizuku_too_old">Update Shizuku to use it here</string>
+
+    <string name="pause_all">Pause all profiles</string>
+    <string name="pause_all_about">Nothing changes while paused</string>
+    <string name="defend">Repair changes</string>
+    <string name="defend_about">If something else changes a value back while the app is open, set it again</string>
+    <string name="restore_screen_off">Put back when the screen turns off</string>
+    <string name="restore_screen_off_about">Instead of waiting until you leave the app</string>
+    <string name="close_settings">Close Settings screens</string>
+    <string name="close_settings_about">Removes Android Settings from recents before hiding Developer options, so they cannot be wiped. Needs Shizuku.</string>
+    <string name="hidden_title">Values this Android version hides</string>
+    <string name="hidden_about">Android 17 does not tell apps whether these are on. Say what is normal for you, so AppSet knows what to go back to.</string>
+    <string name="hidden_developer">Developer options are normally on</string>
+    <string name="hidden_usb">USB debugging is normally on</string>
+
+    <string name="theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="dynamic_color">Wallpaper colors</string>
+    <string name="dynamic_color_about">Match the colors of your phone</string>
+    <string name="pure_black">Pure black</string>
+    <string name="pure_black_about">Saves power on OLED screens</string>
+
+    <string name="export">Export profiles</string>
+    <string name="export_about">Save everything you set up to a file</string>
+    <string name="import_title">Import profiles</string>
+    <string name="import_about">Adds to what you have. Apps in the file replace the ones here.</string>
+    <plurals name="export_done">
+        <item quantity="one">Saved %d profile</item>
+        <item quantity="other">Saved %d profiles</item>
+    </plurals>
+    <string name="export_failed">The file could not be written</string>
+    <plurals name="import_done">
+        <item quantity="one">Imported %d profile</item>
+        <item quantity="other">Imported %d profiles</item>
+    </plurals>
+    <string name="import_review">Import these profiles?</string>
+    <string name="import_review_about">Only import files from people you trust. The settings below will be changed on this phone.</string>
+    <string name="import_sensitive">Marked settings can weaken the protection of your phone.</string>
+    <string name="import_skipped">Left out because they are broken: %1$d</string>
+    <string name="import_empty">This backup has no profiles in it</string>
+    <string name="import_action">Import</string>
+    <string name="import_not_backup">This is not an AppSet backup</string>
+    <string name="import_too_new">This backup comes from a newer AppSet. Update first.</string>
+
+    <string name="automation">Allow Tasker and similar apps</string>
+    <string name="automation_about">Other apps can apply, restore and pause with your token</string>
+    <string name="automation_token">Token</string>
+    <string name="automation_renew">New token</string>
+    <string name="automation_help">Send a broadcast to %1$s with one of these actions and the extras token, package and minutes:\nAPPLY, RESTORE, PAUSE, RESUME\nEach starts with %2$s</string>
+
+    <string name="check_updates">Check for updates</string>
+    <string name="check_updates_about">Once a day, from GitHub</string>
+    <string name="updates">Updates</string>
+    <string name="version">Version %1$s</string>
+    <string name="source_code">Source code</string>
+    <string name="source_code_about">GitHub, GPL-3.0 license</string>
+    <string name="report_problem">Report a problem</string>
+    <string name="report_problem_about">Or ask for a feature</string>
+    <string name="privacy">Privacy</string>
+    <string name="privacy_about">No account, no ads, no tracking. AppSet only goes online to look for updates.</string>
+
+    <!-- Updates -->
+    <string name="update_check_now">Check now</string>
+    <string name="update_checking">Looking for updates</string>
+    <string name="update_current">You have the latest version</string>
+    <string name="update_available">Version %1$s is available</string>
+    <string name="update_install">Download and install</string>
+    <string name="update_open_page">Open on GitHub</string>
+    <string name="update_downloading">Downloading, %1$d%%</string>
+    <string name="update_installing">Waiting for Android to install it</string>
+    <string name="update_continue">Continue installing</string>
+    <string name="update_notes">What changed</string>
+    <string name="update_error_offline">No connection to GitHub</string>
+    <string name="update_error_none">There is no published version yet</string>
+    <string name="update_error_rate">GitHub is busy. Try again in an hour.</string>
+    <string name="update_error_download">The download did not finish</string>
+    <string name="update_error_damaged">The download was damaged, so it was thrown away</string>
+    <string name="update_error_signature">The file is not signed with the key of this app, so it was thrown away</string>
+    <string name="update_error_install">Android could not install it</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Every app, its own settings</string>
+    <string name="setup_text">AppSet changes phone settings while an app is open and puts them back when you leave.</string>
+    <string name="setup_skip">Skip for now</string>
+    <string name="setup_start">Start using AppSet</string>
+    <string name="setup_required">Required</string>
+    <string name="setup_recommended">Recommended</string>
+    <string name="setup_detect_faster">Add accessibility to react instantly</string>
+    <string name="setup_optional">Optional</string>
+
+    <string name="grant_title">Allow changing settings</string>
+    <string name="grant_text">Android only gives this permission through a computer or Shizuku. You do it once. Both ways also turn on usage access, so AppSet notices when you leave an app.</string>
+    <string name="grant_shizuku">On this phone, with Shizuku</string>
+    <string name="grant_shizuku_button">Allow with Shizuku</string>
+    <string name="grant_shizuku_install">Get Shizuku</string>
+    <string name="grant_shizuku_open">Open Shizuku</string>
+    <string name="grant_shizuku_connect">Connect</string>
+    <string name="grant_failed">Shizuku could not grant it. %1$s</string>
+    <string name="grant_computer">With a computer</string>
+    <string name="grant_step_1">Turn on USB debugging in Developer options and connect the phone.</string>
+    <string name="grant_step_2">Run this command where adb is installed:</string>
+    <string name="grant_step_xiaomi">On Xiaomi, Redmi and POCO also turn on “USB debugging (Security settings)”. On Oppo, Realme and OnePlus turn on “Disable permission monitoring”.</string>
+    <string name="grant_waiting">This screen notices by itself when it worked.</string>
+    <string name="grant_done">AppSet can change settings now.</string>
+
+    <string name="detect_title">App detection</string>
+    <string name="detect_intro">Open your apps as always, and AppSet does the rest. Turn on both, so it reacts instantly and never misses a switch.</string>
+    <string name="detect_accessibility">Accessibility service</string>
+    <string name="detect_accessibility_about">Reacts the moment you open an app, from anywhere. AppSet only looks at which app is in front. It does not read your screen.</string>
+    <string name="detect_usage">Usage access</string>
+    <string name="detect_usage_about">Reliably notices when you leave an app or come back. On its own it reacts up to a second late. Use it alone if a banking app complains about accessibility services.</string>
+    <string name="detect_enable">Turn on</string>
+    <string name="detect_enabled">On</string>
+    <string name="detect_restricted">If Android says this is a restricted setting, open the app info of AppSet, tap the three dots and choose “Allow restricted settings”.</string>
+    <string name="detect_disclosure">AppSet uses the accessibility service only to see which app comes to the front, so it can apply and undo the settings you chose. AppSet does not send this anywhere.</string>
+
+    <!-- Services -->
+    <string name="watcher_name">AppSet app detection</string>
+    <string name="watcher_summary">Applies your settings when an app opens</string>
+    <string name="watcher_description">Lets AppSet notice which app comes to the front, so it can apply the settings you chose for it and put them back when you leave. AppSet only looks at the name of the app. It does not read what is on your screen or what you type, and it does not send anything anywhere.</string>
+    <string name="tile_developer">Developer options</string>
+    <string name="tile_ready">Ready</string>
+    <string name="tile_tap_to_restore">Tap to restore</string>
+    <string name="tile_needs_setup">Not set up</string>
+    <string name="tile_visible">Visible</string>
+    <string name="tile_hidden">Hidden</string>
+
+    <!-- Notifications -->
+    <string name="channel_sessions">Applied settings</string>
+    <string name="channel_sessions_about">Shows what is changed right now and lets you put it back</string>
+    <string name="channel_problems">Problems</string>
+    <string name="channel_problems_about">When a setting could not be changed or put back</string>
+    <string name="channel_updates">Updates</string>
+    <string name="channel_updates_about">When a new version of AppSet is out</string>
+    <string name="notification_idle_title">AppSet is ready</string>
+    <string name="notification_idle_text">Waiting for an app you set up</string>
+    <string name="notification_active_title">Settings for %1$s are on</string>
+    <plurals name="notification_active_many">
+        <item quantity="one">Settings for %d app are on</item>
+        <item quantity="other">Settings for %d apps are on</item>
+    </plurals>
+    <plurals name="notification_until_leave">
+        <item quantity="one">%d setting changed until you leave</item>
+        <item quantity="other">%d settings changed until you leave</item>
+    </plurals>
+    <plurals name="notification_by_hand">
+        <item quantity="one">%d setting changed. Tap Restore when you are done.</item>
+        <item quantity="other">%d settings changed. Tap Restore when you are done.</item>
+    </plurals>
+    <string name="notification_problem_title">A setting needs attention</string>
+    <string name="notification_problem_title_app">%1$s: a setting needs attention</string>
+    <string name="notification_shizuku_title">Shizuku stopped</string>
+    <string name="notification_shizuku_text">It cannot run while USB debugging is off. Tap to start it again.</string>
+    <string name="notification_update_title">AppSet %1$s is out</string>
+    <string name="notification_update_text">Tap to see what changed and install it</string>
+
+    <!-- Problems -->
+    <string name="problem_no_permission">AppSet is not allowed to change settings yet</string>
+    <string name="problem_needs_shizuku">Android protects this setting. It works with Shizuku.</string>
+    <string name="problem_unknown_key">This phone does not have this setting</string>
+    <string name="problem_rejected">Android did not accept this value</string>
+    <string name="problem_not_saved">The storage is full, so AppSet could not note the old value and left it alone</string>
+    <string name="problem_unreadable">Android does not let apps read this setting</string>
+
+    <!-- Catalog: presets -->
+    <string name="preset_banking">Banking</string>
+    <string name="preset_banking_about">Hides Developer options, USB and wireless debugging</string>
+    <string name="preset_banking_warning">Turning USB debugging off stops Shizuku until you start it again. Use “Developer options only” to keep it running.</string>
+    <string name="preset_developer">Developer options only</string>
+    <string name="preset_developer_about">Hides the menu and keeps debugging and Shizuku running</string>
+    <string name="preset_accessibility">Accessibility off</string>
+    <string name="preset_accessibility_about">For apps that refuse to open next to accessibility services</string>
+    <string name="preset_accessibility_warning">Screen readers and other assistive apps stop until you leave the app.</string>
+    <string name="preset_video">Video</string>
+    <string name="preset_video_about">Screen stays on for 30 minutes and rotates freely</string>
+    <string name="preset_reading">Reading</string>
+    <string name="preset_reading_about">Portrait, screen on for 10 minutes, warmer colors</string>
+    <string name="preset_gaming">Gaming</string>
+    <string name="preset_gaming_about">No pop-up notifications, steady brightness</string>
+    <string name="preset_focus">Less tempting</string>
+    <string name="preset_focus_about">Black and white screen for apps that eat your time</string>
+
+    <!-- Catalog: groups -->
+    <string name="group_privacy">Banking and privacy</string>
+    <string name="group_display">Display</string>
+    <string name="group_sound">Sound and notifications</string>
+    <string name="group_network">Network and location</string>
+    <string name="group_motion">Motion</string>
+
+    <!-- Catalog: settings -->
+    <string name="catalog_developer_options">Developer options</string>
+    <string name="catalog_usb_debugging">USB debugging</string>
+    <string name="catalog_wireless_debugging">Wireless debugging</string>
+    <string name="catalog_accessibility">Accessibility</string>
+    <string name="catalog_accessibility_services">Accessibility services</string>
+    <string name="catalog_timeout">Screen timeout</string>
+    <string name="catalog_adaptive_brightness">Adaptive brightness</string>
+    <string name="catalog_brightness">Brightness</string>
+    <string name="catalog_auto_rotate">Auto-rotate</string>
+    <string name="catalog_rotation">Screen direction</string>
+    <string name="catalog_font_scale">Font size</string>
+    <string name="catalog_night_light">Night light</string>
+    <string name="catalog_grayscale">Black and white</string>
+    <string name="catalog_grayscale_mode">Black and white mode</string>
+    <string name="catalog_inversion">Inverted colors</string>
+    <string name="catalog_extra_dim">Extra dim</string>
+    <string name="catalog_peak_refresh">Highest refresh rate</string>
+    <string name="catalog_min_refresh">Lowest refresh rate</string>
+    <string name="catalog_stay_awake">Stay awake while charging</string>
+    <string name="catalog_media_volume">Media volume</string>
+    <string name="catalog_heads_up">Pop-up notifications</string>
+    <string name="catalog_touch_sounds">Touch sounds</string>
+    <string name="catalog_haptics">Touch vibration</string>
+    <string name="catalog_private_dns">Private DNS</string>
+    <string name="catalog_private_dns_host">Private DNS server</string>
+    <string name="catalog_location">Location</string>
+    <string name="catalog_window_animation">Window animations</string>
+    <string name="catalog_transition_animation">Transition animations</string>
+    <string name="catalog_animator_duration">Animator speed</string>
+
+    <string name="value_portrait">Portrait</string>
+    <string name="value_landscape_left">Landscape</string>
+    <string name="value_upside_down">Upside down</string>
+    <string name="value_landscape_right">Landscape, reversed</string>
+    <string name="value_dns_automatic">Automatic</string>
+    <string name="value_dns_host">Custom server</string>
+    <string name="value_hz">%1$s Hz</string>
+    <string name="value_times">%1$s×</string>
+    <string name="value_grayscale">Black and white</string>
+    <string name="services_all_off">All off</string>
+    <string name="services_keep">Services to keep running</string>
+    <string name="services_none">No accessibility service is on right now</string>
+    <plurals name="services_kept">
+        <item quantity="one">Keep %d service</item>
+        <item quantity="other">Keep %d services</item>
+    </plurals>
+</resources>

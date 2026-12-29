@@ -1,0 +1,1 @@
+Own settings for every app. Hide Developer options from banking apps. No root.

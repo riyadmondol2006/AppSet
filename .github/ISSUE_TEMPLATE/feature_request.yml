@@ -1,0 +1,14 @@
+name: Idea
+description: Something AppSet should be able to do
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like to do?
+      description: Describe the situation, not only the solution.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Setting key, if you know it
+      placeholder: global/heads_up_notifications_enabled

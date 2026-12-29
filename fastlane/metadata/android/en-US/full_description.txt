@@ -1,0 +1,18 @@
+AppSet changes Android settings while an app is open and puts them back when you leave.
+
+<b>For example</b>
+• Hide Developer options, USB debugging and wireless debugging while a banking app is open
+• Switch accessibility services off for the one app that complains about them
+• Keep the screen on for videos and recipes
+• Block pop-up notifications in games
+• Turn a distracting app black and white
+• Set refresh rate, brightness, font size, volume, private DNS or animation speed per app
+
+<b>Dependable</b>
+The old value is saved before anything changes, so it comes back after a crash or a reboot too. If Android resets your Developer options, AppSet brings them back.
+
+<b>Made for daily use</b>
+Presets, home screen shortcuts, quick settings tiles, grace period, pause, history, settings explorer, change monitor, Tasker support, export and import.
+
+<b>No root</b>
+One adb command or Shizuku is enough. No ads, no account, no tracking.

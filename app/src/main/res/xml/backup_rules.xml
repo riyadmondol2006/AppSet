@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Profiles and preferences only. What is applied right now lives in no_backup and stays on the device. -->
+<full-backup-content>
+    <include domain="file" path="store/" />
+</full-backup-content>

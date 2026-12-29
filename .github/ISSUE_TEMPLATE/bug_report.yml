@@ -1,0 +1,36 @@
+name: Something does not work
+description: A setting that is not applied, does not come back, or a crash
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 6, Android 17
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: AppSet version
+      description: At the bottom of Settings
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: App detection
+      options:
+        - Accessibility and usage access
+        - Accessibility only
+        - Usage access only
+        - Off
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: History
+      description: What the Activity tab shows around that time. Leave out anything you do not want to share.
